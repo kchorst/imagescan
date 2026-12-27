@@ -1,4 +1,4 @@
-# Images4TimeLine
+# Imagescan
 
 A Windows 11 app that scans a USB drive and the laptop's own drive, then finds photos that look like one or more example photos (portraits, cats, a plate of food, churches, bridges, towers), and lets you refine the results with More like this / Fewer like this. Everything runs offline on a CPU-only laptop. The app never changes or renames a photo and writes nothing to the scanned drive. The one thing it can remove is a duplicate folder, when you ask for it: after checking every file and asking you, it moves the folder to the Windows Recycle Bin, never deleting permanently.
 
